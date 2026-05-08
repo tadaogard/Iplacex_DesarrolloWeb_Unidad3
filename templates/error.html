@@ -1,0 +1,15 @@
+{% extends 'base.html' %}
+
+{% block title %}Error - {{ mensaje }}{% endblock %}
+
+{% block content %}
+<div class="form-container">
+    <h2 style="color: #721c24;">Error</h2>
+    <div class="resultado" style="background-color: #f8d7da; border-left-color: #721c24;">
+        <p>{{ mensaje }}</p>
+    </div>
+    <div style="text-align: center; margin-top: 20px;">
+        <a href="{{ url_for('index') }}" class="btn btn-ejercicio">Volver al Menú</a>
+    </div>
+</div>
+{% endblock %}
